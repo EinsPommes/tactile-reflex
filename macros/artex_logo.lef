@@ -12,10 +12,6 @@ MACRO artex_logo
   ORIGIN 0 0 ;
   SIZE 130.000 BY 36.200 ;
   SYMMETRY X Y ;
-  OBS
-    LAYER met4 ;
-      RECT 0 0 130.000 36.200 ;
-  END
 END artex_logo
 
 END LIBRARY

@@ -72,10 +72,6 @@ MACRO {NAME}
   ORIGIN 0 0 ;
   SIZE {W:.3f} BY {H:.3f} ;
   SYMMETRY X Y ;
-  OBS
-    LAYER met4 ;
-      RECT 0 0 {W:.3f} {H:.3f} ;
-  END
 END {NAME}
 
 END LIBRARY
