@@ -18,6 +18,11 @@
 
 `default_nettype none
 
+// Silizium-Logo (nur Metall, keine Funktion) - siehe macros/ und tools/make_logo.py
+(* blackbox, keep *)
+module artex_logo ();
+endmodule
+
 module tt_um_innovate3d_artex (
     input  wire [7:0] ui_in,
     output wire [7:0] uo_out,
@@ -28,6 +33,8 @@ module tt_um_innovate3d_artex (
     input  wire       clk,
     input  wire       rst_n
 );
+    (* keep *) artex_logo logo ();
+
     // ---- Eingaenge synchronisieren ----
     reg [2:0] sck_s, mosi_s, cs_s;
     always @(posedge clk or negedge rst_n) begin
