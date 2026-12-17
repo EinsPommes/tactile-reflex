@@ -28,8 +28,8 @@
       "instances": {
         "logo": {
           "location": [
-            15,
-            95
+            26.5,
+            100
           ],
           "orientation": "N"
         }
@@ -48,5 +48,5 @@
   ],
   "ERROR_ON_DISCONNECTED_PINS": false,
   "ERROR_ON_PDN_VIOLATIONS": false,
-  "RT_MAX_LAYER": "met3"
+  "RT_MAX_LAYER": "met4"
 }

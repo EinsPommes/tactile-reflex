@@ -10,7 +10,7 @@ MACRO artex_logo
   CLASS BLOCK ;
   FOREIGN artex_logo 0 0 ;
   ORIGIN 0 0 ;
-  SIZE 130.000 BY 36.200 ;
+  SIZE 108.000 BY 30.500 ;
   SYMMETRY X Y ;
 END artex_logo
 

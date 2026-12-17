@@ -1,10 +1,10 @@
 #!/usr/bin/env python3
-"""Erzeugt das Silizium-Logo 'ARTEX / INNOVATE3D-LABS' als GDS + LEF (SKY130, met4).
-Jedes Pixel ist ein Quadrat auf met4 (GDS 71/20). Aufruf: python3 tools/make_logo.py"""
+"""Erzeugt das Silizium-Logo 'ARTEX / INNOVATE3D-LABS' als GDS + LEF (SKY130, met5).
+Jedes Pixel ist ein Quadrat auf met5 (GDS 71/20). Aufruf: python3 tools/make_logo.py"""
 import gdstk
 
 NAME = "artex_logo"
-LAYER, DT = 71, 20          # met4 drawing (SKY130)
+LAYER, DT = 72, 20          # met5 drawing (SKY130)
 PR_LAYER, PR_DT = 235, 4    # prBoundary
 
 F = {  # 5x7 Pixelfont
@@ -39,17 +39,14 @@ def text_rects(text, pitch, size, x0, y0):
                     rects.append((x, y, x+size, y+size))
     return rects
 
-W = 130.0
-M = 3.0   # Rand
-p1, s1 = 2.2, 1.9           # grosse Zeile
-p2, s2 = 1.4, 1.1           # kleine Zeile
-h1 = 7*p1; h2 = 7*p2
-H = round(M + h2 + 5 + h1 + M, 2)
-
+# met5: min. Breite 1.6, min. Abstand 1.6 -> Pixel 1.8, Pitch 3.5 (Abstand 1.7)
+W = 108.0
+M = 3.0
+p1, s1 = 3.5, 1.8
+h1 = 7*p1
+H = round(M + h1 + M, 2)
 w1 = len("ARTEX")*6*p1 - p1 + s1
-w2 = len("INNOVATE3D-LABS")*6*p2 - p2 + s2
-rects = text_rects("INNOVATE3D-LABS", p2, s2, (W-w2)/2, M)
-rects += text_rects("ARTEX", p1, s1, (W-w1)/2, M + h2 + 5)
+rects = text_rects("ARTEX", p1, s1, (W-w1)/2, M)
 
 lib = gdstk.Library(unit=1e-6, precision=1e-9)
 cell = lib.new_cell(NAME)
