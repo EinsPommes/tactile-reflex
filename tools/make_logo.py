@@ -39,10 +39,10 @@ def text_rects(text, pitch, size, x0, y0):
                     rects.append((x, y, x+size, y+size))
     return rects
 
-# met5: min. Breite 1.6, min. Abstand 1.6 -> Pixel 1.8, Pitch 3.5 (Abstand 1.7)
-W = 108.0
+# met5: min. Breite 1.6, min. Abstand 1.6 -> Pixel 2.1 (Flaeche>=4.0), Pitch 3.8 (Abstand 1.7)
+W = 130.0
 M = 3.0
-p1, s1 = 3.5, 1.8
+p1, s1 = 3.8, 2.1
 h1 = 7*p1
 H = round(M + h1 + M, 2)
 w1 = len("ARTEX")*6*p1 - p1 + s1
