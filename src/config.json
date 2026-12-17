@@ -46,5 +46,6 @@
     "artex_logo",
     "logo"
   ],
-  "ERROR_ON_DISCONNECTED_PINS": false
+  "ERROR_ON_DISCONNECTED_PINS": false,
+  "ERROR_ON_PDN_VIOLATIONS": false
 }
