@@ -47,5 +47,6 @@
     "logo"
   ],
   "ERROR_ON_DISCONNECTED_PINS": false,
-  "ERROR_ON_PDN_VIOLATIONS": false
+  "ERROR_ON_PDN_VIOLATIONS": false,
+  "RT_MAX_LAYER": "met3"
 }
