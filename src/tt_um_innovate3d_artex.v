@@ -1,4 +1,4 @@
-// Tiny-Tapeout-Wrapper fuer den Tast-Reflex-Kern (tactile_reflex.v)
+// Artex - Tiny-Tapeout-Wrapper (Innovate3D-Labs) fuer den Tast-Reflex-Kern (tactile_reflex.v)
 //
 // Pins:
 //   ui_in[0]  SCK   (SPI Mode 0, max. clk/4)
@@ -18,7 +18,7 @@
 
 `default_nettype none
 
-module tt_um_tactile_reflex (
+module tt_um_innovate3d_artex (
     input  wire [7:0] ui_in,
     output wire [7:0] uo_out,
     input  wire [7:0] uio_in,

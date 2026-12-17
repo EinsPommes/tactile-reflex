@@ -1,7 +1,7 @@
 # Tiny Tapeout project information
 project:
-  title:        "Tactile Reflex - Rutsch-Reflex fuer Robotergreifer"
-  author:       "Jannik (EinsPommes)"
+  title:        "Artex - Tactile Reflex Chip (Innovate3D-Labs)"
+  author:       "Jannik (EinsPommes), Innovate3D-Labs"
   discord:      ""
   description:  "Erkennt Rutschen aus 4 Tastsensor-Werten in wenigen Takten und loest einen Griff-Reflex aus, per SPI konfigurierbar"
   language:     "Verilog"
@@ -9,10 +9,10 @@ project:
 
   tiles: "1x2"
 
-  top_module:  "tt_um_tactile_reflex"
+  top_module:  "tt_um_innovate3d_artex"
 
   source_files:
-    - "tt_um_tactile_reflex.v"
+    - "tt_um_innovate3d_artex.v"
     - "tactile_reflex.v"
 
 pinout:

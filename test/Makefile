@@ -6,7 +6,7 @@ SIM ?= icarus
 FST ?= -fst # Use more efficient FST format
 TOPLEVEL_LANG ?= verilog
 SRC_DIR = $(PWD)/../src
-PROJECT_SOURCES = tt_um_tactile_reflex.v tactile_reflex.v
+PROJECT_SOURCES = tt_um_innovate3d_artex.v tactile_reflex.v
 
 ifneq ($(GATES),yes)
 

@@ -1,6 +1,6 @@
 ## How it works
 
-Tactile Reflex ist ein kleiner "Rueckenmark"-Chip fuer Roboter-Greifer. Er bekommt die
+Artex von Innovate3D-Labs ist ein kleiner Tast-Reflex-Chip. Er ist ein kleiner "Rueckenmark"-Chip fuer Roboter-Greifer. Er bekommt die
 Druckwerte von 4 Tastsensoren (je 8 Bit) per SPI und bildet pro Sample die Differenz zum
 vorherigen Wert. Die Summe der Betraege ist die Vibrationsenergie. Beim Rutschen eines
 Objekts steigt sie an. Ist Kontakt vorhanden (Summe der Kraefte >= Kontakt-Schwelle) und
